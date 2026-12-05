@@ -1,2 +1,27 @@
-TTS
-gradio
+# Clonador de Voz Nilbex
+
+Solução de síntese e clonagem de voz (*Text-to-Speech*) com Inteligência Artificial desenvolvida pela **Nilbex**, equipada com interface gráfica interativa acessível diretamente pelo navegador.
+
+## Funcionalidades
+- **Clonagem Zero-Shot:** Reproduz o timbre de uma voz a partir de uma amostra curta de áudio (6 a 10 segundos).
+- **Suporte Nativo ao Português:** Utiliza o modelo multilíngue **XTTS-v2** para entonação natural.
+- **Interface Web Nilbex:** Permite gravar pelo microfone ou fazer upload de arquivos de áudio de forma simples e rápida via **Gradio**.
+
+## Tecnologias Utilizadas
+- **Python 3**
+- **Coqui TTS (XTTS-v2):** Modelo de *Deep Learning* para síntese vocal.
+- **Gradio:** Framework para interface gráfica web.
+
+## Como executar localmente
+1. Clone este repositório e instale as dependências:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Inicie a aplicação:
+   ```bash
+   python app.py
+   ```
+3. Abra o navegador no endereço exibido no terminal (geralmente `http://127.0.0.1:7860`).
+
+## Aviso Ético e Uso Responsável
+Este projeto foi desenvolvido com foco em inovação tecnológica e portfólio. A tecnologia de clonagem de voz da **Nilbex** deve ser utilizada exclusivamente com o consentimento explícito do titular da voz.
